@@ -1,6 +1,6 @@
-# Install remotes & pluripotent if not already installed.  pluripotent won't reinstall if it's already up-to-date.
-if( !requireNamespace("remotes") ) utils::install.packages("remotes")
-remotes::install_github("OuhscBbmc/pluripotent")
+# Install pak & pluripotent if not already installed.  pluripotent won't reinstall if it's already up-to-date.
+if( !requireNamespace("pak") ) utils::install.packages("pak")
+pak::pak("OuhscBbmc/pluripotent")
 
 # Discover repo name & parent directory.
 project_name          <- basename(normalizePath(".."))
