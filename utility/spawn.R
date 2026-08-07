@@ -1,6 +1,6 @@
 # Install pak & pluripotent if not already installed.  pluripotent won't reinstall if it's already up-to-date.
 if( !requireNamespace("pak") ) utils::install.packages("pak")
-pak::pak("OuhscBbmc/pluripotent")
+pak::pkg_install("github::OuhscBbmc/pluripotent", ask = FALSE)
 
 # Discover repo name & parent directory.
 project_name          <- basename(normalizePath(".."))
